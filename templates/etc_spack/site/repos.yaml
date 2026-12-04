@@ -12,7 +12,7 @@ repos:
     destination: $spack/var/spack/repos/sbn-spack
     branch: spack-v1.0
   wirecell:
-    git: https://github.com/WireCell/wire-cell-spack
+    git: https://github.com/gartung/wire-cell-spack
     destination: $spack/var/spack/repos/wire-cell-spack
     branch: master
   dune_spack:
