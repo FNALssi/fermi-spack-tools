@@ -668,8 +668,8 @@ _copy_back_logs() {
        "$spack_source_dir"/var/spack/extensions \
        "$spack_source_dir"/var/spack/repos \
     | _cmd $DEBUG_3 tar -C "$tar_tmp/spack_env" -x
-  _cmd $DEBUG_3 $PIPE tar -C "$(spack location -S)" -c . \
-    | _cmd $DEBUG_3 tar -C "$tar_tmp/spack-stage" -x
+#  _cmd $DEBUG_3 $PIPE tar -C "$(spack location -S)" -c . \
+#    | _cmd $DEBUG_3 tar -C "$tar_tmp/spack-stage" -x
   for spack_env in $(spack env list); do
     _cmd $DEBUG_3 $PIPE spack -e $spack_env \
           ${common_spack_opts[*]:+"${common_spack_opts[@]}"} \
